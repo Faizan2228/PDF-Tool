@@ -1,0 +1,6 @@
+{
+  "name": "LocalPDF",
+  "description": "Fast, private 100% client-side PDF toolkit. Merge, compress, split, convert, sign, rotate, and protect PDFs directly in your browser with zero uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
